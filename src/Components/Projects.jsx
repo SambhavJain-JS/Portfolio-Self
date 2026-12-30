@@ -18,6 +18,7 @@ export default function Projects() {
   const projects = [
     {
       title: "SAHAYAK",
+      githubLink: "https://github.com/SambhavJain-22/Sahayak-AI",
       type: "Voice-first AI assistant",
       description: "WhatsApp assistant and mobile web app that explain Ayushman Bharat PM-JAY with guided Q&A, built for users with low literacy. 2nd Runner-Up, MIT India IRS Hackathon 2026 (Team Nexora).",
       technologies: ["Python", "FastAPI", "Mistral", "RAG", "Sarvam", "WhatsApp Cloud API"],
@@ -36,6 +37,7 @@ export default function Projects() {
     },
     {
       title: "Crop Disease Prediction",
+      githubLink: "https://github.com/SambhavJain-22/crop-disease-prediction-system",
       type: "Computer vision",
       description: "CNN trained on 2,100+ potato leaf images, reaching 96% validation accuracy, served through FastAPI to web and mobile apps.",
       technologies: ["TensorFlow", "Keras", "FastAPI", "React", "React Native"],
@@ -44,6 +46,7 @@ export default function Projects() {
     },
     {
       title: "RetailMitra",
+      githubLink: "https://github.com/SambhavJain-22/retailMitra",
       type: "Offline-first Android app",
       description: "Inventory and sales app for small retail shops that works without internet. Field-tested with 10+ shop owners.",
       image: ma1,
@@ -53,10 +56,11 @@ export default function Projects() {
     },
     {
       title: "Admission Assistant Robot",
+      githubLink: "https://github.com/SambhavJain-22/Admission-Assitant-Robot",
       type: "Campus robot",
       description: "Recognizes faces with 85% accuracy and gives visitors a tour of the campus.",
       image: addRobot,
-      technologies: ["ESP32-CAM", "Edge Impulse", "Raspberry Pi"],
+      technologies: ["ESP32-CAM", "Edge Impulse", "Blynk", "DFPlayer Mini", "I2C LCD"],
       category: "Robotics/IoT",
       featured: true,
     },
@@ -135,6 +139,7 @@ export default function Projects() {
     },
     {
       title: "Obstacle Avoiding Robot with Telematics",
+      githubLink: "https://github.com/SambhavJain-22/IoT-Robot-with-Telematics",
       type: "Autonomous Robot",
       description: "Built an intelligent robot using ESP32 that avoids obstacles autonomously and sends real-time temperature and humidity data through a web dashboard.",
       technologies: ["ESP32", "L298N", "Ultrasonic Sensor", "DHT11", "IoT"],
@@ -247,6 +252,9 @@ const categories = [
                 <li key={project.title} className="py-4 border-b border-gray-700/50">
                   <h3 className="text-lg font-medium text-white">{project.title}</h3>
                   <p className="text-gray-400 text-sm mt-1">{project.description}</p>
+                  {project.githubLink && (
+                    <a href={project.githubLink} target="_blank" rel="noopener noreferrer" className="text-blue-400 text-sm hover:underline">Code</a>
+                  )}
                 </li>
               ))}
             </ul>
